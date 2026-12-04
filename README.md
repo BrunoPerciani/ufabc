@@ -1,31 +1,79 @@
-# University Activities: Programming to Solve Problems 💻
+# UFABC: Activities and Lab Reports
 
-This repository brings together academic projects and activities developed during my undergraduate studies at the Federal University of ABC (UFABC). Across these activities, I use programming to explore ideas, analyze information, and solve problems related to different subjects.
+Code, data and results of the activities I developed during my undergraduate studies at the
+**Federal University of ABC (UFABC)**. Each activity keeps its raw data, the notebook with the
+full processing, the results it produces and the final report, so anyone can check or rerun it.
 
-The repository documents my work and learning throughout university, showing how programming can be applied in academic contexts.
+[🇧🇷 Versão em português](#versão-em-português) ·
+[Contents](#contents) ·
+[Folder structure](#folder-structure) ·
+[Run the notebooks](#run-the-notebooks)
 
-## 📌 About this repository
+---
 
-The activities in this repository were developed as part of university courses and projects. Each one addresses a different topic or problem and may use different programming languages, tools, or methods depending on its goals.
+## Contents
 
-The focus is on applying programming and computational thinking to practical tasks, supporting problem solving, analysis, and the development of solutions.
+### 2026.3 (3rd term of 2026)
 
-## 📚 Repository structure
+**[Materiais e suas Propriedades (ESTO006-17)](2026.3/Materiais%20e%20suas%20Propriedades)**,
+Profa. Dra. Mathilde Champeau · group *Monômeros*
 
-The repository is organized by subject, course, or activity. Each folder contains the materials related to a particular piece of work, such as source code, notebooks, documentation, or supporting files.
+| Lab | Topic | Main result |
+|---|---|---|
+| [Laboratório 01](2026.3/Materiais%20e%20suas%20Propriedades/Laborat%C3%B3rio%2001) | X-ray diffraction | FCC structure, a = 0.4950 nm: the sample is lead (Pb) |
+| [Laboratório 02](2026.3/Materiais%20e%20suas%20Propriedades/Laborat%C3%B3rio%2002) | Microstructural analysis | ASTM grain size G = 8.65 ± 0.48 for SAE 1010 steel |
+| [Laboratório 03](2026.3/Materiais%20e%20suas%20Propriedades/Laborat%C3%B3rio%2003) | Mechanical testing | Tensile tests of steel and PP, three-point bending of a ceramic |
 
-The contents and organization may vary depending on the requirements of each activity. Consult the files in each folder for more information about that work.
+## Folder structure
 
-## ▶️ How to use
+Activities are organized by **term → course → activity**, and every activity follows the same layout:
 
-You can browse the files directly on GitHub or download the repository to explore them locally. Requirements and instructions may differ between activities, so check the corresponding folder for any specific setup or usage information.
+```
+<term>/                         e.g. 2026.3
+└── <course>/                   e.g. Materiais e suas Propriedades
+    ├── README.md               Course overview and list of activities
+    └── <activity>/             e.g. Laboratório 01
+        ├── README.md           What was done, results and files
+        ├── Dados/              Raw data (as received or measured)
+        ├── Resultados/         Tables and figures produced by the notebook
+        ├── <activity>.ipynb    Full processing in Python, commented step by step
+        ├── <activity>.docx     Final report
+        └── [Atividade NN] ….pdf  Lab instructions
+```
 
-## 📝 Notes
+To add a new course, create its folder inside the term, copy this layout and add a line to the
+table above.
 
-This repository serves as a record of academic work and learning. It may grow over time as I complete additional university activities and projects involving programming.
+## Run the notebooks
 
-## 🧑‍💻 Author
+Requirements: Python 3.10 or newer.
 
-Bruno Zomignani Perciani  
-Undergraduate Student at the Federal University of ABC (UFABC)  
-📧 [bruno.perciani@aluno.ufabc.edu.br](mailto:bruno.perciani@aluno.ufabc.edu.br)
+```bash
+git clone https://github.com/BrunoPerciani/ufabc.git
+cd ufabc
+pip install -r requirements.txt
+jupyter notebook
+```
+
+Open the notebook of the activity and run all cells. The README of each activity says which
+files it reads and writes.
+
+---
+
+## Versão em português
+
+Este repositório reúne o código, os dados, os resultados e os relatórios das atividades da
+graduação na **Universidade Federal do ABC (UFABC)**. As atividades estão organizadas por
+**quadrimestre → disciplina → atividade**, e cada uma tem um README com o que foi feito, os
+principais resultados e a descrição dos arquivos.
+
+- **2026.3 · [Materiais e suas Propriedades](2026.3/Materiais%20e%20suas%20Propriedades)**:
+  [Laboratório 01](2026.3/Materiais%20e%20suas%20Propriedades/Laborat%C3%B3rio%2001) (difração de raios X),
+  [Laboratório 02](2026.3/Materiais%20e%20suas%20Propriedades/Laborat%C3%B3rio%2002) (análise microestrutural) e
+  [Laboratório 03](2026.3/Materiais%20e%20suas%20Propriedades/Laborat%C3%B3rio%2003) (ensaios mecânicos).
+
+## Author
+
+**Bruno Zomignani Perciani**, undergraduate student at UFABC ·
+[ORCID 0009-0009-4558-6301](https://orcid.org/0009-0009-4558-6301) ·
+[bruno.perciani@aluno.ufabc.edu.br](mailto:bruno.perciani@aluno.ufabc.edu.br)
