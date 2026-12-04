@@ -1,0 +1,7 @@
+# Libraries used by the notebooks (tested with Python 3.11)
+numpy>=1.24
+pandas>=2.0
+matplotlib>=3.7
+scipy>=1.10
+pillow>=10.0
+jupyter
