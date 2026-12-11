@@ -24,6 +24,12 @@ Profa. Dra. Mathilde Champeau · group *Monômeros*
 | [Laboratório 02](2026.3/Materiais%20e%20suas%20Propriedades/Laborat%C3%B3rio%2002) | Microstructural analysis | ASTM grain size G = 8.65 ± 0.48 for SAE 1010 steel |
 | [Laboratório 03](2026.3/Materiais%20e%20suas%20Propriedades/Laborat%C3%B3rio%2003) | Mechanical testing | Tensile tests of steel and PP, three-point bending of a ceramic |
 
+**[Engenharia Econômica (ESTO013-17)](2026.3/Engenharia%20Econ%C3%B4mica)**
+
+| Activity | Topic |
+|---|---|
+| [Estudos para a P2](2026.3/Engenharia%20Econ%C3%B4mica/Estudos%20para%20a%20P2) | Solved exercises for the 2nd exam: interest-factor tables and interpolation, depreciation, cash flows and IRR |
+
 ## Folder structure
 
 Activities are organized by **term → course → activity**, and every activity follows the same layout:
@@ -71,6 +77,8 @@ principais resultados e a descrição dos arquivos.
   [Laboratório 01](2026.3/Materiais%20e%20suas%20Propriedades/Laborat%C3%B3rio%2001) (difração de raios X),
   [Laboratório 02](2026.3/Materiais%20e%20suas%20Propriedades/Laborat%C3%B3rio%2002) (análise microestrutural) e
   [Laboratório 03](2026.3/Materiais%20e%20suas%20Propriedades/Laborat%C3%B3rio%2003) (ensaios mecânicos).
+- **2026.3 · [Engenharia Econômica](2026.3/Engenharia%20Econ%C3%B4mica)**:
+  [Estudos para a P2](2026.3/Engenharia%20Econ%C3%B4mica/Estudos%20para%20a%20P2) (exercícios resolvidos para a prova).
 
 ## Author
 
